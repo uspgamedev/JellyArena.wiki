@@ -9,7 +9,7 @@ Tarefas realizadas:
 * Configuração do ambiente
 * Estudo sobre lua e LOVE2D
 * Inicio do desenvolvimento do jogo:
- * Movimentação básica do personagem
- * Implementação simples de projétil
+  * Movimentação básica do personagem
+  * Implementação simples de projétil
 
 ### Semana 2 - 13/08 a 19/08
