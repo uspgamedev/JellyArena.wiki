@@ -3,7 +3,7 @@
 
 * [[Project Structure | Project-structure]]
 
-### Members pages (For MAC0214 in portuguese)
+### Members pages (for MAC0214 in portuguese)
 
 * [[Felipe Brigalante | Felipe]]
 * [[Hugo Mitsumori | Hugo]]
