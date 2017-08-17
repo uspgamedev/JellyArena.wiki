@@ -1,9 +1,9 @@
 
-**Welcome to Jelly Arena wiki**
+## **Welcome to Jelly Arena wiki**
 
 * [[Project Structure | Project-structure]]
 
-## Members pages (For MAC0214 in portuguese)
+### Members pages (For MAC0214 in portuguese)
 
 * [[Felipe Brigalante | Felipe]]
 * [[Hugo Mitsumori | Hugo]]
