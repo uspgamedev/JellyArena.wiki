@@ -13,3 +13,8 @@ Tarefas realizadas:
   * Implementação simples de projétil
 
 ### Semana 2 - 13/08 a 19/08
+* Revisão da proposta
+* Discussão da estrutura do projeto
+* Implementação de um inimigo que segue o jogador
+* Início da implementação da interação do inimigo com o jogador:
+  * Colisão do projétil com o inimigo
