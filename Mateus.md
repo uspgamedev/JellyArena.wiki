@@ -18,3 +18,13 @@ Tarefas realizadas:
 * Implementação de um inimigo que segue o jogador
 * Início da implementação da interação do inimigo com o jogador:
   * Colisão do projétil com o inimigo
+
+### Semana 3 - 20/08 a 26/08
+* Estudo de arquitetura entidade-componente
+* Discussão sobre utilização de uma biblioteca para facilitar a arquitetura de entidade-componente
+  * Após teste de uma implementação nossa e uma implementação da biblioteca [lovetoys](https://github.com/lovetoys/lovetoys) decidimos utilizar a biblioteca
+* Refatoração do nosso código que estava com  orientação a objeto para entidade-componente
+  * Movimentação do player
+  * Tiros
+  * HUD
+  * Inimigo que segue o player
