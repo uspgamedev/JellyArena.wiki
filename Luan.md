@@ -16,3 +16,11 @@ Página dos relatórios semanais do aluno Luan Torres para a disciplina MAC0214
 * Criação de issues acompanhando o cronograma
 * Estudo de técnicas de IA para jogos
 * Estudo de técnicas de aprendizado
+
+### Semana 3 - 20/08 a 26/08
+
+* Definição da estrutura para utilizar o modelo de entidade-componente
+* Estudo da biblioteca [Lovetoys](https://github.com/lovetoys/lovetoys)
+* Estudo de técnicas de IA para jogos
+* Estudo de técnicas de aprendizado
+* Refatoração de parte do código
