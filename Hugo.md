@@ -22,4 +22,6 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 ### Semana 4 - 28/08 a 01/09 (branch entity-component-refactor)
 
 * Adaptação à nova arquitetura: a forma de pensar é bem diferente do Orientado a Objetos que estávamos acostumados. Todo o código está sendo reestruturado e organizado de um jeito diferente, baseado em Sistemas, Entidades e Componentes, ao invés de associações de classes
+* Início do Sistema de Colisões: checagem de colisão com os cantos da tela
+* Testes de colisão com a biblioteca padrão de física do love2d (love.physics). Implementado a colisão da Bullet.
 
