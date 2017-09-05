@@ -28,3 +28,8 @@ Tarefas realizadas:
   * Tiros
   * HUD
   * Inimigo que segue o player
+
+### Semana 4 - 27/08 a 02/09
+* Discussão sobre funcionamento da inteligência artificial dos inimigos
+* Implementação do sistema de wave
+* Estudo sobre como implementar a inteligência artificial das waves
