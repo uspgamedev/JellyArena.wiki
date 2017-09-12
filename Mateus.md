@@ -33,3 +33,6 @@ Tarefas realizadas:
 * Discussão sobre funcionamento da inteligência artificial dos inimigos
 * Implementação do sistema de wave
 * Estudo sobre como implementar a inteligência artificial das waves
+
+## Semana 5 - 03/09 a 09/09
+(Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
