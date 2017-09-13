@@ -25,3 +25,10 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Início do Sistema de Colisões: checagem de colisão com os cantos da tela
 * Testes de colisão com a biblioteca padrão de física do love2d (love.physics). Implementado a colisão da Bullet.
 
+### Semana 5 - 04/09 a 08/09
+* (Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
+
+### Semana 6 - 11/09 a 15/09
+* Discussão sobre a necessidade de utilizar uma biblioteca de física e colisão (por hora, não será usada)
+* Sistema básico de mensagens de usuário e debug
+* Discussão de estratégias de resolução de colisões
