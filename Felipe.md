@@ -21,3 +21,15 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
   * Tiros
   * HUD
   * Inimigo que segue o player
+
+### Semana 4 - 27/08 a 02/09
+* Discussão sobre funcionamento da inteligência artificial dos inimigos
+* Implementação do sistema de wave
+* Estudo sobre como implementar a inteligência artificial das waves
+
+### Semana 5 - 03/09 a 09/09
+(Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
+
+### Semana 6 - 09/09 a 15/09
+* Implementação do sistema de colisão utilizando a arquitetura entidade componente
+* Organização do código para permitir inimigos com diversos tipos de ataque/movimento
