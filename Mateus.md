@@ -36,3 +36,16 @@ Tarefas realizadas:
 
 ## Semana 5 - 03/09 a 09/09
 (Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
+
+## Semana 6 - 10/09 a 16/09
+* Implementação do HP drop quando a bala alcança seu *range* máximo
+* Implementação do sistema de colisão e seus componentes
+  * Colisão Player e HP drop: recupera HP
+  * Colisão Enemy e Bullet: mata o inimigo
+  * Colisão Enemy e Player: tira HP do player
+* Melhoramento do Inimigo
+  * Adição de um Timer ao ataque do inimigo (impede que o inimigo de dano a cada frame)
+* Implementação de uma entidade Damage
+  * Entidade que não aparece na tela pois é criada e removida no mesmo frame
+  * Caso o inimigo possa atacar e esteja próximo o suficiente do jogador, cria essa entidade simulando um ataque
+  * Colisão Player e Damage: tira HP do player (substitui a colisão Player e Enemy)
