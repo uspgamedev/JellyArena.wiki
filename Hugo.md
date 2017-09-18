@@ -32,3 +32,6 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Discussão sobre a necessidade de utilizar uma biblioteca de física e colisão (por hora, não será usada)
 * Sistema básico de mensagens de usuário e debug
 * Discussão de estratégias de resolução de colisões
+* Implementação do sistema de menus
+
+### Semana 7 - 18/09 a 22/09
