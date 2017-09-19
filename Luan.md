@@ -42,3 +42,4 @@ Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplina
 * Criação do gameState
 * Organização do código com base no gameState
 * Estudo da implementação de aprendizado no código atual
+* Refatoração do código
