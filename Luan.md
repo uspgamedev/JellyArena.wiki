@@ -24,3 +24,21 @@ Página dos relatórios semanais do aluno Luan Torres para a disciplina MAC0214
 * Estudo de técnicas de IA para jogos
 * Estudo de técnicas de aprendizado
 * Refatoração de parte do código
+
+### Semana 4 - 27/08 a 02/09
+
+* Correção de bugs
+  * Dependência na ordem de inclusão de entidades
+  * Dependências circulares no código
+* Organização do projeto
+* Revisão do código
+
+### Semana 5 - 03/09 a 09/09
+
+Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 6 - 10/09 a 16/09
+
+* Criação do gameState
+* Organização do código com base no gameState
+* Estudo da implementação de aprendizado no código atual
