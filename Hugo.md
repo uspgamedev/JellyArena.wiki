@@ -35,3 +35,8 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Implementação do sistema de menus
 
 ### Semana 7 - 18/09 a 22/09
+* Composição de 2 samples de trilha sonora
+* Implementação inicial do sistema de som
+
+### Semana 8 - 25/09 a 29/09
+* Refatoração do Controlador de Som
