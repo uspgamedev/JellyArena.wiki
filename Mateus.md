@@ -49,3 +49,8 @@ Tarefas realizadas:
   * Entidade que não aparece na tela pois é criada e removida no mesmo frame
   * Caso o inimigo possa atacar e esteja próximo o suficiente do jogador, cria essa entidade simulando um ataque
   * Colisão Player e Damage: tira HP do player (substitui a colisão Player e Enemy)
+
+## Semana 7 - 17/09 a 23/09
+* Estudo sobre IA em jogos de modo geral
+* Discussão sobre IA do jogo: impasse entre **Behavior Tree** e **GOAP**, GOAP nos pareceu melhor para implementar aprendizagem
+* Refatoração do código, principalmente com a declaração de variáveis locais
