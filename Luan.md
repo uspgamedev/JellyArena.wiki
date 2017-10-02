@@ -43,3 +43,18 @@ Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplina
 * Organização do código com base no gameState
 * Estudo da implementação de aprendizado no código atual
 * Refatoração do código
+
+### Semana 7 - 17/09 a 23/09
+
+* Estudo da técnica GOAP de IA
+* Estudo da técnica Behavior Tree de IA
+* Definição da estrutura de aprendizado
+* Definição da estrutura geral da IA
+* Refatoração do código
+
+### Semana 8 - 24/09 a 30/09
+
+* Estudo de técnicas de animação por esqueletos
+* Estudo de sistemas dinâmicos com molas
+* Planejamento da identidade visual do jogo
+* Planejamento do sistema de animação
