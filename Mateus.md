@@ -54,3 +54,10 @@ Tarefas realizadas:
 * Estudo sobre IA em jogos de modo geral
 * Discussão sobre IA do jogo: impasse entre **Behavior Tree** e **GOAP**, GOAP nos pareceu melhor para implementar aprendizagem
 * Refatoração do código, principalmente com a declaração de variáveis locais
+
+## Semana 8 - 24/09 a 30/09
+* Inicio do desenvolvimento da IA dos inimigos:
+  * 3 ações adicionadas: MeleeAttack, RangedAttack, FollowPlayer
+  * 2 pré-requisitos: InRange, AttackAvailable
+* Adição do inimigo com ataque a distância
+* Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer
