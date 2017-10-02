@@ -60,4 +60,4 @@ Tarefas realizadas:
   * 3 ações adicionadas: MeleeAttack, RangedAttack, FollowPlayer
   * 2 pré-requisitos: InRange, AttackAvailable
 * Adição do inimigo com ataque a distância
-* Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer
+* Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer. Com essa mudança, podemos criar um inimigo que ataca tanto a distância como de perto, como a IA decide qual o melhor ataque ainda não foi implementado.
