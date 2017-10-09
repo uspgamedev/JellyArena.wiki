@@ -61,3 +61,8 @@ Tarefas realizadas:
   * 2 pré-requisitos: InRange, AttackAvailable
 * Adição do inimigo com ataque a distância
 * Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer. Com essa mudança, podemos criar um inimigo que ataca tanto a distância como de perto, como a IA decide qual o melhor ataque ainda não foi implementado.
+
+## Semana 9 - 01/10 a 07/10
+* Refatoração nos componentes de ataque, ao invés de um unico componente guardar todos atributos, dividiu-se em vários componentes
+* Inicio da implementação de um ataque do tipo "dash"
+* Implementação de estado para as ações (ações podem durar mais de um frame agora)
