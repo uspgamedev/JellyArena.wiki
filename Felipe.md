@@ -33,3 +33,20 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
 ### Semana 6 - 09/09 a 15/09
 * Implementação do sistema de colisão utilizando a arquitetura entidade componente
 * Organização do código para permitir inimigos com diversos tipos de ataque/movimento
+
+## Semana 7 - 17/09 a 23/09
+* Estudo sobre IA em jogos de modo geral
+* Discussão sobre IA do jogo: impasse entre **Behavior Tree** e **GOAP**, GOAP nos pareceu melhor para implementar aprendizagem
+* Refatoração do código, principalmente com a declaração de variáveis locais
+
+## Semana 8 - 24/09 a 30/09
+* Inicio do desenvolvimento da IA dos inimigos:
+  * 3 ações adicionadas: MeleeAttack, RangedAttack, FollowPlayer
+  * 2 pré-requisitos: InRange, AttackAvailable
+* Adição do inimigo com ataque a distância
+* Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer. Com essa mudança, podemos criar um inimigo que ataca tanto a distância como de perto, como a IA decide qual o melhor ataque ainda não foi implementado.
+
+## Semana 9 - 01/10 a 07/10
+* Refatoração nos componentes de ataque, ao invés de um unico componente guardar todos atributos, dividiu-se em vários componentes
+* Inicio da implementação de um ataque do tipo "dash"
+* Implementação de estado para as ações (ações podem durar mais de um frame agora)
