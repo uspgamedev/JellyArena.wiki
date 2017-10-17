@@ -66,3 +66,7 @@ Tarefas realizadas:
 * Refatoração nos componentes de ataque, ao invés de um unico componente guardar todos atributos, dividiu-se em vários componentes
 * Inicio da implementação de um ataque do tipo "dash"
 * Implementação de estado para as ações (ações podem durar mais de um frame agora)
+
+## Semana 10 - 08/10 a 14/10
+* Implementação da geração da Wave, inicialmente gera uma wave aleatória
+* Estudo para armazenamento das estatísticas e da aprendizagem
