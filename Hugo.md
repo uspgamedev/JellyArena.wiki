@@ -46,3 +46,6 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Implementação do controlados de menus
 * Implementação dos menus de pause, opções, game over
 * Implementação da interface de upgrade de stats do personagem
+
+### Semana 10 - 09/10 a 13/10
+* (Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas)
