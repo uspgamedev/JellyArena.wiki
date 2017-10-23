@@ -70,3 +70,11 @@ Tarefas realizadas:
 ## Semana 10 - 08/10 a 14/10
 * Implementação da geração da Wave, inicialmente gera uma wave aleatória
 * Estudo para armazenamento das estatísticas e da aprendizagem
+
+## Semana 11 - 15/10 a 21/10
+* Implementação da geração de estatísticas, por enquanto o único dado é o dano dado ao jogador
+* Implementação de um score baseado na estatística, cada ação recebe um score em cada wave, esse score é somado ao score total dessa ação da seguinte forma: 80% do score da ação + 20% do score da wave
+  * Score da wave é o total de dano dado ao jogador independente da ação
+* Geração do conjunto de inimigos baseados nesse score, quanto maior o score maior a chance de ser escolhido
+* Implementação de uma aprendizagem simples: seguindo a ideia de aprendizagem por reforço, waves iniciais tem mais chance de não seguir o score mas ser completamente aleatória, dessa forma os dados gerados serão mais precisos
+* Implementação de um sistema de log (em progresso)
