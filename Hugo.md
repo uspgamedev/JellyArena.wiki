@@ -52,3 +52,6 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 
 ### Semana 11 - 16/10 a 20/10
 * Sistema de Armadilhas (armadilha de dano, cura e empurrão)
+
+### Semana 12 - 23/10 a 27/10 
+* Finalização da Interface básica de Upgrade de Status do Player
