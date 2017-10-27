@@ -55,3 +55,5 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 
 ### Semana 12 - 23/10 a 27/10 
 * Finalização da Interface básica de Upgrade de Status do Player
+* Adição de Status para os Inimigos
+* Interação Player-Inimigo com cálculo baseado nos Status
