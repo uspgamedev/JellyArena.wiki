@@ -78,3 +78,14 @@ Tarefas realizadas:
 * Geração do conjunto de inimigos baseados nesse score, quanto maior o score maior a chance de ser escolhido
 * Implementação de uma aprendizagem simples: seguindo a ideia de aprendizagem por reforço, waves iniciais tem mais chance de não seguir o score mas ser completamente aleatória, dessa forma os dados gerados serão mais precisos
 * Implementação de um sistema de log (em progresso)
+
+## Semana 12 - 22/10 a 28/10
+* Finalização da implementação do sistema de log
+* Implementação da câmera do jogo utilizando a biblioteca HUMP
+  * Atualização do sistema de borda, agora a arena não é limitada pela janela mas por um valor fixo
+* Implementação da colisão do jogador com o inimigo:
+  * Essa colisão não gera dano ao jogador - o dano é gerado a partir de uma nova entidade criada pela inteligêcia artificial do inimigo e a colisão do jogador com essa entidade que causa dano
+  * Dessa forma, o inimigo "apenas" empurra o jogador
+* Implementação da cor do inimigo baseada no seu conjunto de ações:
+  * Inimigos com o mesmo conjunto de ações tem a mesma cor
+  * Cor é gerada automaticamente a partir de uma funções de hash
