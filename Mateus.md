@@ -89,3 +89,12 @@ Tarefas realizadas:
 * Implementação da cor do inimigo baseada no seu conjunto de ações:
   * Inimigos com o mesmo conjunto de ações tem a mesma cor
   * Cor é gerada automaticamente a partir de uma funções de hash
+
+## Semana 13 - 29/10 a 04/11
+* Refatoração de boa parte do código, principis mudanças:
+  * snake_case => camelCase
+  * global functions => global table of functions
+  * global funtions => local functions
+  * if a ~= nil => if a
+  * if a == true => if a
+* Tentativa de correção do bug [#42](https://github.com/uspgamedev/JellyArena/issues/42) sem sucesso
