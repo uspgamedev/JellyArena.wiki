@@ -62,3 +62,5 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Refatoração do Upgrade de Status do Player
 * Implementação do ataque em área do jogador com interface de carga
 * Melhoramento da música ambiente da Wave
+
+### Semana 14 - 06/11 a 10/11
