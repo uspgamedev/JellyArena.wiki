@@ -50,3 +50,19 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
 * Refatoração nos componentes de ataque, ao invés de um unico componente guardar todos atributos, dividiu-se em vários componentes
 * Inicio da implementação de um ataque do tipo "dash"
 * Implementação de estado para as ações (ações podem durar mais de um frame agora)
+
+## Semana 9 - 08/10 a 14/10
+(Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
+
+## Semana 10 - 15/10 a 21/10
+* Finalizado ataque "dash"
+* Adicionado custo aos objetivos dos inimigos (agora eles podem tomar decisões diferentes dependendo do estado do jogo)
+
+## Semana 11 - 22/10 a 28/10
+* Refatoração do GameState, permitindo maior flexibilidade para manipular o estado do jogo e especificar transições entre estados.
+
+## Semana 12 - 29/10 a 05/11
+* Adicionado pequenos intervalos entre as waves
+* Inimigos nascem em pequenos intervalos nos cantos do mapa
+* Informações extras adicionadas os HUD do usuário (Estado do jogo, inimigos vivos, etc)
+* 
