@@ -98,3 +98,11 @@ Tarefas realizadas:
   * if a ~= nil => if a
   * if a == true => if a
 * Tentativa de correção do bug [#42](https://github.com/uspgamedev/JellyArena/issues/42) sem sucesso
+
+## Semana 14 - 05/11 a 11/11
+* Refatoração do arquivo Util.lua, muitas funções não relaiconadas estavam lá, principais mudanças:
+  * Funções de cálculo de _status_ foram movidas para o componente
+  * Função de som foi movida para a sua respectiva _controller_
+* Mudança de todas as _controllers_ para uma pasta própria
+* **GameState** deixa de ser composta por funções globais, agora é um tabela global
+* Correção do bug [#42](https://github.com/uspgamedev/JellyArena/issues/42), principal alteração é que apenas o sistema de CleanUp que pode remover entitades da _engine_
