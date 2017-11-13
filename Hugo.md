@@ -64,3 +64,8 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Melhoramento da música ambiente da Wave
 
 ### Semana 14 - 06/11 a 10/11
+* Desenvolvimento da música ambiente da wave
+
+### Semana 15 - 13/11 a 17/11
+* Finalização da música ambiente da wave
+* Seleção de efeitos sonoros
