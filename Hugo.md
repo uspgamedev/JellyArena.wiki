@@ -69,3 +69,4 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 ### Semana 15 - 13/11 a 17/11
 * Finalização da música ambiente da wave
 * Seleção de efeitos sonoros
+* Finalização da música ambiente da luta com o chefe final
