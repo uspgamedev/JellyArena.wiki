@@ -70,3 +70,5 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Finalização da música ambiente da wave
 * Seleção de efeitos sonoros
 * Finalização da música ambiente da luta com o chefe final
+* Música de GameOver
+* melhoras no sistema controlador de som
