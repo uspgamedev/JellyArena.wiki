@@ -106,3 +106,14 @@ Tarefas realizadas:
 * Mudança de todas as _controllers_ para uma pasta própria
 * **GameState** deixa de ser composta por funções globais, agora é um tabela global
 * Correção do bug [#42](https://github.com/uspgamedev/JellyArena/issues/42), principal alteração é que apenas o sistema de CleanUp que pode remover entitades da _engine_
+
+## Semana 15 - 12/11 a 18/11
+* Aperfeiçoamento da geração de estatísticas:
+  * Normaliza os dados a partir da quantidade de inimigos com aquela ação, dessa forma, uma ação não vai ter uma pontuação muito alta simplemente porque a probabilidade era muito alta
+  * Duração da horda adiciona uma pontuação a todas as ações presentes
+  * O mesmo ocorre a quantidade de tiros errados do jogador
+* Aperfeiçoamento da aprendizagem com a adição de uma taxa de aprendizagem, hordas iniciais tem uma maior taxa de aprendizagem enquanto hordas finais a experiência é mais importante que a nova aprendizagem
+* Refatoração na criação do inimigo de forma que seja mais fácil definir seus status, dessa forma, é possível criar novos inimigos com o conjunto de ações já implementados
+  * A criação do inimigo foi dividida em etapas
+  * As ações de ataque foram generalizadas e desacopladas de forma que novas ações podem ser derivadas dela
+  * Os ataques tem seus status como multiplicadores do status do inimigo
