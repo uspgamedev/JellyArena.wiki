@@ -65,4 +65,12 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
 * Adicionado pequenos intervalos entre as waves
 * Inimigos nascem em pequenos intervalos nos cantos do mapa
 * Informações extras adicionadas os HUD do usuário (Estado do jogo, inimigos vivos, etc)
-* 
+
+##Semana 13 - 06/11 a 12/11
+* Implementada geração dos Boss final utilizando as ações que proporcionaram mais dificuldade ao jogador
+* Alteração na implementação de algumas ações para evitar glitches no Boss
+
+## Semana 14 - 13/11 a 19/11
+* Implementação do Boss com multiplos ataques
+* Criação do mapa (background) do jogo
+* Implementação do mapa no jogo
