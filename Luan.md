@@ -58,3 +58,42 @@ Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplina
 * Estudo de sistemas dinâmicos com molas
 * Planejamento da identidade visual do jogo
 * Planejamento do sistema de animação
+
+### Semana 9 - 01/10 a 07/10
+
+* Estudo de técnicas de animação procedural
+* Inicio da implementação do sistema de animação
+
+### Semana 10 - 08/10 a 14/10
+
+* Semana da utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 11 - 15/10 a 21/10
+
+* Semana da utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 12 - 22/10 a 28/10
+
+* Semana da utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 13 - 29/10 a 04/11
+
+* Semana da utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 14 - 05/11 a 11/11
+
+* Semana da utilizada para a conclusão de trabalhos de outras disciplinas
+
+### Semana 15 - 12/11 a 18/11
+
+* Revisão do sistema de animação
+  * Replanejamento do sistema
+  * Troca de técnicas utilizadas
+  * Remoção do código anterior
+  * Estudo de Pixel Art
+* Produção de arte e animações
+  * Jogador
+  * Inimigos
+* Programação do sistema de animação
+* Integração do sistema com demais áreas do jogo
+* Balanceamento do jogo
