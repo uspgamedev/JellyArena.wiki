@@ -77,3 +77,4 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 ### Semana 16 - 20/11 a 21/11
 * Implementação do menu inicial e tela de créditos
 * Correções rápidas
+* Tela ensinando como jogar
