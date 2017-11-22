@@ -39,7 +39,7 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 * Implementação inicial do sistema de som
 
 ### Semana 8 - 25/09 a 29/09
-* Refatoração do Controlador de Som30/\mesanterior &  \\ \hline
+* Refatoração do Controlador de Som30
 * Finalização das 3 samples e inclusão no projeto para fins de teste
 
 ### Semana 9 - 02/10 a 06/10
@@ -76,3 +76,4 @@ Página dos relatórios semanais do aluno Hugo Mitsumori para a disciplina MAC02
 
 ### Semana 16 - 20/11 a 21/11
 * Implementação do menu inicial e tela de créditos
+* Correções rápidas
