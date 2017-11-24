@@ -74,3 +74,10 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
 * Implementação do Boss com multiplos ataques
 * Criação do mapa (background) do jogo
 * Implementação do mapa no jogo
+
+### Semana 16 - 20/11 a 26/11
+* Corrigido bug onde alguns inimigos eram gerados sem nenhuma ação causando um crash no jogo
+* Adicionada fonte no estilo pixel art dentro do jogo
+* Corrigido bug nos menus
+* Corrigido textos dentro do jogo
+* Armadilhas readicionadas no jogo através de um novo tipo de inimigo que não ataca diretamente o jogador, mas fica colocando armadilhas que causam dano ao jogador no mapa
