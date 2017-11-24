@@ -97,3 +97,12 @@ Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplina
 * Programação do sistema de animação
 * Integração do sistema com demais áreas do jogo
 * Balanceamento do jogo
+
+### Semana 16 - 19/11 a 25/11
+
+* Ajustes na arte
+* Criação do sistema de particulas
+* Criação de efeitos visuais
+* Balanceamento do jogo
+* Confecção do poster
+* Escrita do relatório final
