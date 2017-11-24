@@ -101,7 +101,7 @@ Semana da pátria, utilizada para a conclusão de trabalhos de outras disciplina
 ### Semana 16 - 19/11 a 25/11
 
 * Ajustes na arte
-* Criação do sistema de particulas
+* Criação do sistema de partículas
 * Criação de efeitos visuais
 * Balanceamento do jogo
 * Confecção do poster
