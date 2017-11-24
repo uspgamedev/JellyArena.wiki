@@ -34,43 +34,43 @@ Página dos relatórios semanais do aluno Felipe Brigalante para a disciplina MA
 * Implementação do sistema de colisão utilizando a arquitetura entidade componente
 * Organização do código para permitir inimigos com diversos tipos de ataque/movimento
 
-## Semana 7 - 17/09 a 23/09
+### Semana 7 - 17/09 a 23/09
 * Estudo sobre IA em jogos de modo geral
 * Discussão sobre IA do jogo: impasse entre **Behavior Tree** e **GOAP**, GOAP nos pareceu melhor para implementar aprendizagem
 * Refatoração do código, principalmente com a declaração de variáveis locais
 
-## Semana 8 - 24/09 a 30/09
+### Semana 8 - 24/09 a 30/09
 * Inicio do desenvolvimento da IA dos inimigos:
   * 3 ações adicionadas: MeleeAttack, RangedAttack, FollowPlayer
   * 2 pré-requisitos: InRange, AttackAvailable
 * Adição do inimigo com ataque a distância
 * Mudança dos ataques de componentes para entidades, agora um inimigo tem várias entidades filhas que são os ataques e cada ataque tem suas próprias propriedades e seu próprio timer. Com essa mudança, podemos criar um inimigo que ataca tanto a distância como de perto, como a IA decide qual o melhor ataque ainda não foi implementado.
 
-## Semana 9 - 01/10 a 07/10
+### Semana 9 - 01/10 a 07/10
 * Refatoração nos componentes de ataque, ao invés de um unico componente guardar todos atributos, dividiu-se em vários componentes
 * Inicio da implementação de um ataque do tipo "dash"
 * Implementação de estado para as ações (ações podem durar mais de um frame agora)
 
-## Semana 9 - 08/10 a 14/10
+### Semana 10 - 08/10 a 14/10
 (Semana dedica a outros trabalhos com prazos mais curtos, estudo de outras disciplinas e descanso)
 
-## Semana 10 - 15/10 a 21/10
+### Semana 11 - 15/10 a 21/10
 * Finalizado ataque "dash"
 * Adicionado custo aos objetivos dos inimigos (agora eles podem tomar decisões diferentes dependendo do estado do jogo)
 
-## Semana 11 - 22/10 a 28/10
+### Semana 12 - 22/10 a 28/10
 * Refatoração do GameState, permitindo maior flexibilidade para manipular o estado do jogo e especificar transições entre estados.
 
-## Semana 12 - 29/10 a 05/11
+### Semana 13 - 29/10 a 05/11
 * Adicionado pequenos intervalos entre as waves
 * Inimigos nascem em pequenos intervalos nos cantos do mapa
 * Informações extras adicionadas os HUD do usuário (Estado do jogo, inimigos vivos, etc)
 
-##Semana 13 - 06/11 a 12/11
+### Semana 14 - 06/11 a 12/11
 * Implementada geração dos Boss final utilizando as ações que proporcionaram mais dificuldade ao jogador
 * Alteração na implementação de algumas ações para evitar glitches no Boss
 
-## Semana 14 - 13/11 a 19/11
+### Semana 15 - 13/11 a 19/11
 * Implementação do Boss com multiplos ataques
 * Criação do mapa (background) do jogo
 * Implementação do mapa no jogo
